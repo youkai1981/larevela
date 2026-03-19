@@ -9,3 +9,4 @@ npm install
 npm run dev
 
 
+PS:运行链接钱包前需安装chrome的MetaMask插件
